@@ -80,7 +80,6 @@ h2 {
     min-width: 470px;
 }
 
-/* Style for the tab buttons */
 .tab-button {
     align-items: center;
     background: none;
@@ -99,12 +98,10 @@ h2 {
 }
 }
 
-/* Active tab style */
 .button-tab-button.active {
      border-image: url(cp-btn-yellow-active.svg) 0 20 fill;
 }
 
-/* Content sections */
 .button-tab-content {
     padding: 20px;
     border: 1px solid #ccc;

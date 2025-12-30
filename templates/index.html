@@ -26,7 +26,7 @@
                 document.getElementById("discord_bot").innerText =
                     data.discord_bot;
             }
-            setInterval(fetchStatus, 10000); // Refresh every 10 sec
+            setInterval(fetchStatus, 10000); // refresh every 10 sec
             window.onload = fetchStatus;
         </script>
     </head>
@@ -173,17 +173,17 @@
 
             buttons.forEach((button) => {
                 button.addEventListener("click", () => {
-                    // Remove 'active' class from all buttons
+                    // remove 'active' class from all buttons
                     buttons.forEach((btn) => btn.classList.remove("active"));
-                    // Hide all content sections
+                    // hide all content sections
                     contents.forEach(
                         (content) => (content.style.display = "none"),
                     );
 
-                    // Add 'active' class to the clicked button
+                    // add 'active' class to the clicked button
                     button.classList.add("active");
 
-                    // Show the selected tab content
+                    // show the selected tab content
                     const tabId = button.getAttribute("data-tab");
                     document.getElementById(tabId).style.display = "block";
                 });
