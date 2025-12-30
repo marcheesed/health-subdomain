@@ -1,0 +1,22 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48" width="232" height="48">
+	<defs>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp1">
+			<path d="m232 0v29.86l-16.65 18.14h-215.35v-23h12v-2h-12v-23z"/>
+		</clipPath>
+		<image  width="232" height="48" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOgAAAAwAQMAAAAhCqR5AAAAAXNSR0IB2cksfwAAAANQTFRF/O4KO4yAEgAAABlJREFUeJxjZMAHGEdlR2VHZUdlR2UHSBYAj3AAMakD+KsAAAAASUVORK5CYII="/>
+		<clipPath clipPathUnits="userSpaceOnUse" id="cp2">
+			<path d="m232 0v29.86l-16.65 18.14h-215.35v-23h12v-2h-12v-23z"/>
+		</clipPath>
+	</defs>
+	<style>
+		.s0 { fill: #000000 } 
+		.s1 { fill: #fcee0a } 
+	</style>
+	<g clip-path="url(#cp1)">
+		<path fill-rule="evenodd" class="s0" d="m232 0v29.86l-16.65 18.14h-215.35v-23h12v-2h-12v-23z"/>
+		<use id="Layer 1" href="#img1" x="0" y="0"/>
+	</g>
+	<g id="Clip-Path" clip-path="url(#cp2)">
+		<path class="s1" d="m232 29.86l0.74 0.67 0.26-0.28v-0.39zm0-29.86h1v-1h-1zm-16.65 48v1h0.44l0.3-0.32zm-215.35 0h-1v1h1zm0-23v-1h-1v1zm12 0v1h1v-1zm0-2h1v-1h-1zm-12 0h-1v1h1zm0-23v-1h-1v1zm233 29.85v-29.85h-2v29.85zm-16.92 18.82l16.65-18.14-1.47-1.35-16.65 18.14zm-216.09 0.32h215.35v-2h-215.35zm-1-24v23h2v-23zm13-1h-12v2h12zm-1-1v2h2v-2zm-11 1h12v-2h-12zm-1-24v23h2v-23zm233-1h-232v2h232z"/>
+	</g>
+</svg>

@@ -1,0 +1,219 @@
+@font-face {
+    font-family: BlenderProBook;
+    font-style: normal;
+    font-weight: 400;
+    src: url(BlenderPro-Book-a6763c9a.woff2) format("woff2");
+}
+
+@font-face {
+    font-family: Refinery-25;
+    font-style: normal;
+    font-weight: 400;
+    src: url(Refinery-25SemiBold-dac0d12b.woff2) format("woff2");
+}
+
+body {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.4;
+    font-size: 1.1rem;
+    font-family: BlenderProBook;
+    color: white;
+}
+
+body {
+    background-image: url(dots_yellow.png);
+    background-position: 20px 0;
+    top: 0;
+    background-color: black;
+}
+
+.flex {
+    display: flex;
+    gap: 45px;
+
+}
+
+.container {
+    min-width: 220px;
+    width: 100%;
+    display: block;
+    font-family: BlenderProBook;
+    color: white;
+    align-items: center;
+    background:
+        linear-gradient(90deg, #fcee0a 2px, transparent 0) 0 0,
+        linear-gradient(90deg, #fcee0a 2px, transparent 0) 0 100%,
+        linear-gradient(270deg, #fcee0a 2px, transparent 0) 100% 0,
+        linear-gradient(270deg, #fcee0a 2px, transparent 0) 100% 100%,
+        linear-gradient(180deg, #fcee0a 2px, transparent 0) 0 0,
+        linear-gradient(180deg, #fcee0a 2px, transparent 0) 100% 0,
+        linear-gradient(0deg, #fcee0a 2px, transparent 0) 0 100%,
+        linear-gradient(0deg, #fcee0a 2px, transparent 0) 100% 100%;
+    background-repeat: no-repeat;
+    background-size: 28px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin: -2px 0;
+    padding: 20px;
+    text-align: center;
+
+}
+
+h1 {
+    font-family: Refinery-25,sans-serif;
+    color: #fcee0a;
+}
+
+h2 {
+    font-family: Refinery-25,sans-serif;
+    color: #ccc;
+    font-size: 2.5rem;
+}
+
+
+
+
+#container-2 {
+    min-width: 470px;
+}
+
+/* Style for the tab buttons */
+.tab-button {
+    align-items: center;
+    background: none;
+    border-image: url(cp-btn-black.svg) 0 20 fill;
+    border-style: solid;
+    border-width: 0 20px;
+    color: white;
+    cursor: pointer;
+    display: inline-flex;
+    height: 48px;
+    justify-content: center;
+    min-width: 212px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+}
+
+/* Active tab style */
+.button-tab-button.active {
+     border-image: url(cp-btn-yellow-active.svg) 0 20 fill;
+}
+
+/* Content sections */
+.button-tab-content {
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    width: 100%;
+}
+
+#button-content {
+    width: 100%;
+    max-height: 100%;
+}
+
+#button-tab1, #button-tab2, #button-tab3 {
+    width: 100%;
+    max-width:520px;
+}
+
+.button-tabs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.button-tabs button {
+    align-items: center;
+    background: none;
+    border-image: url(cp-btn-yellow.svg) 0 20 fill;
+    border-style: solid;
+    border-width: 0 20px;
+    color: #fcee0a;
+    cursor: pointer;
+    display: inline-flex;
+    height: 48px;
+    justify-content: center;
+    min-width: 212px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: BlenderProBook;
+    font-weight:bold;
+    font-size: 1.2rem;
+
+}
+
+.tab-button.active {
+     border-image: url(cp-btn-yellow-active.svg) 0 20 fill;
+     color:black
+}
+
+
+.button-flex {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.button-tab-content {width:100%}
+
+.full-container {
+    display:flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+@media max-width: 768px {
+    .container {
+        min-width: 200px;
+    }
+    #container-2 {
+        min-width: 200px;
+    }
+}
+
+
+body {
+  --sb-track-color: #252422;
+  --sb-thumb-color: #fcee0a;
+  --sb-size: 14px;
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size)
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 1px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 1px;
+
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+    scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+}
+
+
+#button-content a {
+    font-weight: bold;
+    color:aqua;
+    text-decoration: none;
+}
+
+#button-content b {
+    color:#ed5951;
+}

@@ -1,0 +1,193 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>STATUS</title>
+        <link
+            rel="icon"
+            href="{{ url_for('static', filename='favicon.ico') }}"
+            type="image/x-icon"
+        />
+        <link
+            rel="stylesheet"
+            href="{{ url_for('static', filename='profile.css') }}"
+        />
+
+        <script>
+            async function fetchStatus() {
+                const response = await fetch("/api/status");
+                const data = await response.json();
+                document.getElementById("status").innerText = data.status;
+                document.getElementById("reason").innerText = data.reason;
+                document.getElementById("timestamp").innerText = data.timestamp;
+                document.getElementById("username").innerText = data.username;
+                document.getElementById("firewall").innerText = data.firewall;
+                document.getElementById("discord_bot").innerText =
+                    data.discord_bot;
+            }
+            setInterval(fetchStatus, 10000); // Refresh every 10 sec
+            window.onload = fetchStatus;
+        </script>
+    </head>
+    <body>
+        <div class="full-container">
+            <img
+                src="{{ url_for('static', filename='logo.png') }}"
+                alt="cyberpunk logo"
+            />
+            <div class="flex">
+                <div class="container">
+                    <h1>DEVICE OVERVIEW</h1>
+                    <div class="device-container">
+                        <p>FIREWALL: <span id="firewall"></span></p>
+                        <p>CURRENT_USER: <span id="username"></span></p>
+                        <p>BOT STATUS: <span id="discord_bot"></span></p>
+                    </div>
+                </div>
+                <div class="container">
+                    <h1>POWER STATUS</h1>
+                    <div class="status-container">
+                        <p>STATUS: <span id="status"></span></p>
+                        <p>INFO: <span id="reason"></span></p>
+                        <p>LAST UPDATE: <span id="timestamp"></span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="container" id="container-2">
+                <h2>USER PROFILE</h2>
+
+                <div class="button-flex">
+                    <div class="button-tabs">
+                        <button
+                            class="tab-button active"
+                            data-tab="button-tab1"
+                        >
+                            ABOUT ME
+                        </button>
+                        <button class="tab-button" data-tab="button-tab2">
+                            PROFILE
+                        </button>
+                        <button class="tab-button" data-tab="button-tab3">
+                            CONTACTS
+                        </button>
+                    </div>
+                    <div id="button-content">
+                        <div class="button-tab-content" id="button-tab1">
+                            <p>
+                                hi welcome to one of my bajillion subdomains.
+                                this one in specific is
+                                <b
+                                    >regarding a discord bot connected to my
+                                    power source</b
+                                >, if it goes down, the bot lets me know.
+                            </p>
+                            <p>
+                                my name is marcy username marcheesed and i love
+                                to play and draw and code. i love cyberpunk if
+                                that isnt obvious enough and webdev in specific.
+                                i never really know what to put here.
+                            </p>
+                            <p>
+                                profile has all the actually important stuff
+                                about me, go there if you want to actually see
+                                what i've done. <
+                            </p>
+                        </div>
+                        <div
+                            class="button-tab-content"
+                            id="button-tab2"
+                            style="display: none"
+                        >
+                            <p>
+                                i am a self taught artist, character designer,
+                                and 2d animator of 5+ years specializing in
+                                rotoscoping and short form loops (think gifs).
+                                <b>
+                                    i don't really draw anymore aside for
+                                    work.</b
+                                >
+                            </p>
+                            <p>
+                                i have
+                                <b>
+                                    extensive experience and knowledge in
+                                    python3, sqlite and html/css and
+                                    javascript</b
+                                >. i have also worked with
+                                <b>
+                                    jinja2, flask, react, postgresql, rust, and
+                                    lua.</b
+                                >. but i'm always looking to learn more. and
+                                further my knowledge.
+                            </p>
+                            <p>
+                                <b>
+                                    i own the
+                                    <a href="https://pastry.diy">pastry.diy</a>
+                                    and
+                                    <a href="https://kawfee.net">kawfee.net</a>
+                                    sites</b
+                                >, in which i did visual assets and ui design
+                                for pastry and kawfee i did backend development,
+                                visual assets, ui design and mobile
+                                optimization, aswell as leading the moderation
+                                team of both sites.
+                            </p>
+                            <p>
+                                <b> i am a developer for </b>
+                                <a href="https://juicespace.org">juicespace</a>,
+                                in which i did the visual assets and some ui
+                                design.
+                            </p>
+                            <p>
+                                <b>
+                                    i am a moderator for
+                                    <a href="https://tetratto.com"
+                                        >tetratto.com</a
+                                    >,
+                                    <a href="https://shrimpcamp.org"
+                                        >shrimpcamp.org</a
+                                    >,
+                                    <a href="https://repris.org">repris.org</a>
+                                    and
+                                    <a href="https://fluffle.cc">fluffle.cc</a>.
+                                </b>
+                            </p>
+                        </div>
+                        <div
+                            class="button-tab-content"
+                            id="button-tab3"
+                            style="display: none"
+                        >
+                            check <a href="https://marcheesed.dev">here</a> for
+                            contact info im lazy
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            const buttons = document.querySelectorAll(".tab-button");
+            const contents = document.querySelectorAll(".button-tab-content");
+
+            buttons.forEach((button) => {
+                button.addEventListener("click", () => {
+                    // Remove 'active' class from all buttons
+                    buttons.forEach((btn) => btn.classList.remove("active"));
+                    // Hide all content sections
+                    contents.forEach(
+                        (content) => (content.style.display = "none"),
+                    );
+
+                    // Add 'active' class to the clicked button
+                    button.classList.add("active");
+
+                    // Show the selected tab content
+                    const tabId = button.getAttribute("data-tab");
+                    document.getElementById(tabId).style.display = "block";
+                });
+            });
+        </script>
+    </body>
+</html>
